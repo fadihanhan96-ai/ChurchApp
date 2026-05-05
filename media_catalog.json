@@ -4,8 +4,13 @@
       "id": "audio-1",
       "title": "ترنيمة القداس",
       "description": "جوقة الكنيسة",
-      "path": "https://www.dropbox.com/s/abcd1234efgh/audio1.mp3?dl=1",
-      "thumbnail": "https://www.dropbox.com/s/abcd1234efgh/audio1-cover.jpg?dl=1"
+      "path": "https://www.dropbox.com/s/abcd1234efgh/audio1.mp3?dl=1"
+    }و
+        {
+      "id": "audio-2",
+      "title": " 2 ترنيمة القداس",
+      "description": "جوقة الكنيسة",
+      "path": "https://www.dropbox.com/s/abcd1234efgh/audio2.mp3?dl=2"
     }
   ],
   "video": [
@@ -13,8 +18,13 @@
       "id": "video-1",
       "title": "تراتيل عيد الفصح",
       "description": "جوقة الكنيسة في عيد الفصح",
-      "path": "https://www.dropbox.com/s/abcd1234efgh/video1.mp4?dl=1",
-      "thumbnail": "https://www.dropbox.com/s/abcd1234efgh/video1-thumb.jpg?dl=1"
+      "path": "https://www.dropbox.com/s/abcd1234efgh/video1.mp4?dl=1"
+    }و
+        {
+      "id": "video-2",
+      "title": " 2 تراتيل عيد الفصح",
+      "description": "جوقة الكنيسة في عيد الفصح",
+      "path": "https://www.dropbox.com/s/abcd1234efgh/video2.mp4?dl=2"
     }
   ],
   "books": [
@@ -24,6 +34,13 @@
       "author": "الأب يوحنا",
       "coverUrl": "https://www.dropbox.com/s/abcd1234efgh/book1-cover.jpg?dl=1",
       "pdfUrl": "https://www.dropbox.com/s/abcd1234efgh/book1.pdf?dl=1"
+    },
+        {
+      "id": "book-2",
+      "title": "كتاب التراتيل",
+      "author": "الأب بولس",
+      "coverUrl": "https://www.dropbox.com/s/abcd1234efgh/book2-cover.jpg?dl=2",
+      "pdfUrl": "https://www.dropbox.com/s/abcd1234efgh/book2.pdf?dl=2"
     }
   ]
 }
